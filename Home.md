@@ -15,6 +15,19 @@
 <li>取得情報を見やすい形で表示するビューアを提供します（ソースコード、もしくはバイトコードとの対応表示も可能）。</li>
 </ul>
 </section>
+<section class="sub-content">
+<h2 class="sub-title">(2)	EXCAT FOR JAVAの構成</h2>
+Excat for Javaは以下2つのソフトウェアから構成されます。
+<ul class="li-gaiyo">
+<li>情報取得ツール(DumpStack)<br/>
+→Javaアプリケーションを常駐監視し、障害発生時にスタックトレース情報をダンプします。
+</li>
+<li>
+監視設定&情報分析ツール(ConfigEditor&ErrorAnalyzer)<br/>
+→情報取得ツール(DumpStack)に対し、何を障害と見なすかを設定します。また、情報取得ツール(DumpStack)がダンプしたスタックトレース情報を分析します。
+</li></ul>
+<p><img alt="障害対応の現状" src="https://github.com/ipride-jp/excat-dumpstack/wiki/images/structure.png"></p>
+</section>
 <section class="sub-content"><h2 class="sub-title">Excat for Java適用効果</h2>
 
 <table class="product-line-list"><tbody><tr><th>障害解析時の問題点</th>
