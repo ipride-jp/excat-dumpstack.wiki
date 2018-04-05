@@ -34,3 +34,7 @@
 			<td>⇒&nbsp;余計なログから解放され、より原因特定が容易に！</td>
 		</tr></tbody></table><p><a name="excat-download" id="excat-download"></a></p>
 </section>
+<h2 class="sub-title">説明資料ダウンロード</h2>
+
+<ul class="li-square"><li><a class="menu-item__link" href="https://github.com/ipride-jp/excat-document/blob/master/02_%E3%83%91%E3%83%B3%E3%83%95%E3%83%AC%E3%83%BC%E3%83%88/excat%20for%20Java%203.0%E3%83%91%E3%83%B3%E3%83%95%E3%83%AC%E3%83%BC%E3%83%88.pdf" type="application/pdf; length=347656">excat.pdf</a>&nbsp;(340KB)</li>
+</ul><p><a href="http://www.adobe.com/jp/products/acrobat/readstep2.html" target="_blank"><img alt="Adobe Readerのダウンロード" border="0" src="https://www.adobe.com/images/shared/download_buttons/get_adobe_reader.gif"></a>Adobe® Reader®(Acrobat Reader)のダウンロード</p>
