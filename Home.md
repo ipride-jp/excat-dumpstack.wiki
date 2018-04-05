@@ -1,5 +1,6 @@
 <h1 class="title page-title"><span property="schema:name" class="field field--name-title field--type-string field--label-hidden">Excat for Java</span>
 </h1>
+![Excat Image](https://github.com/ipride-jp/excat-dumpstack/wiki/images/products-img01.gif)
 <section class="sub-content">
 <h2 class="sub-title">Excat for Javaの概要</h2>
 <ul class="li-gaiyo">
