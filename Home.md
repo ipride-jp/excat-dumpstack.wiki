@@ -1,6 +1,13 @@
 <h1 class="title page-title"><span property="schema:name" class="field field--name-title field--type-string field--label-hidden">Excat for Java</span>
 </h1>
-![Excat Image](https://github.com/ipride-jp/excat-dumpstack/wiki/images/products-img01.gif)
+<img alt="Excat for Java" src="https://github.com/ipride-jp/excat-dumpstack/wiki/images/products-img01.gif">
+<h2 class="sub-title">障害対応の現状</h2>
+<p><img alt="障害対応の現状" src="https://github.com/ipride-jp/excat-dumpstack/wiki/images/Excat_for_Java.png"></p>
+
+<section class="sub-content">
+<h2 class="sub-title">Excatを適用すると・・・</h2>
+<p><img alt="Excatを適用すると・・・" src="https://github.com/ipride-jp/excat-dumpstack/wiki/images/Excat_for_Java_2.png"></p>
+</section>
 <section class="sub-content">
 <h2 class="sub-title">Excat for Javaの概要</h2>
 <ul class="li-gaiyo">
