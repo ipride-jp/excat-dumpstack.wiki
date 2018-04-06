@@ -31,7 +31,7 @@ Excat for Javaは以下2つのソフトウェアから構成されます。
 <section class="sub-content"><h2 class="sub-title">Excat for Java適用効果</h2>
 
 <table class="product-line-list"><tbody>
-<tr><th>障害解析時の問題点</th><th colspan="2">Excat for Java適用効果</th></tr>
+<tr><th width="20%">障害解析時の問題点</th><th colspan="2">Excat for Java適用効果</th></tr>
 <tr><td>ログの不足</td>
 <td>監視対象の例外やエラーが発生した時点で、該当スタックトレース及び関連するオブジェクトのスナップショットを取得します。<br>	メソッドの引数、オブジェクトの属性や変数、コレクションの中身まで取得できるため、「デバッグログが足りない！」という状況にはもうおちいりません。</td><td>⇒&nbsp;障害再現までのコストを大幅に削減！</td></tr>
 <tr><td>環境依存</td><td>データ、設定条件、システム構成、発生タイミングに依存して発生する障害に対し適確な情報取得ができます。</td>
